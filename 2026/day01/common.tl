@@ -23,7 +23,6 @@ local function nmin(t: {integer:integer}): integer
 end
 
 function M.run(input_fn: string, part: integer) : integer
-    -- if part == 2 then return 0 end
     local ints = util.parse_integers(util.read_file(input_fn))
     local t: {integer:integer} = {}
     for _, i in ipairs(ints) do
